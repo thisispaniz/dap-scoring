@@ -1,6 +1,0 @@
-data/
-runs/
-synthetic/
-kaggle.json
-__pycache__/
-*.pt
